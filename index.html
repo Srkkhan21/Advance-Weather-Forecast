@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advance AI Weather Forecast</title>
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="outer-box">
+        <!-- BOX NAV -->
+        <div class="box-nav">
+          <h3 id="nav-heading">🌦️ Advance AI Weather Forecast</h3>
+          <div class="icons">
+            <span aria-hidden="true" title="Minimize">-</span>
+            <span aria-hidden="true" title="Maximize">&#128470;</span>
+            <span aria-hidden="true" title="Close">&times;</span>
+          </div>
+        </div>
+
+        <!-- LOCATION -->
+        <div class="location-div">
+          <label for="location">Enter your location:</label>
+          <input type="text" id="location-input" required />
+        </div>
+
+        <!-- BUTTON -->
+        <div class="button-div">
+          <button id="check-weather-btn">Check Weather</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEARCHING -->
+    <!-- SEARCHING -->
+<div class="mini-container" id="progress-box" style="display: none;">
+  <div class="mini-box">
+    <p id="progress-info">Initializing...</p>
+    <div id="bar-div">
+      <div id="bar"></div>
+    </div>
+  </div>
+</div>
+  </body>
+</html>
